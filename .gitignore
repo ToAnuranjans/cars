@@ -1,7 +1,9 @@
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
-# dependencies
+# Dependencies
 node_modules/
+.pnp
+.pnp.js
 
 # Expo
 .expo/
@@ -17,21 +19,79 @@ expo-env.d.ts
 *.p12
 *.key
 *.mobileprovision
+ios/Pods/
+android/app/build/
+android/build/
+android/gradle/
+android/local.properties
+android/captures/
+ios/build/
 
-# Metro
-.metro-health-check*
+# Testing
+coverage/
+.jest/
+__snapshots__/
 
-# debug
+# Production
+build/
+web-build/
+*.bundle
+*.jsbundle
+*.bundle.map
+
+# Debug & Logs
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+.metro-health-check*
+*.log
+*.log.*
 
-# macOS
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# OS generated
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 *.pem
 
-# local env files
-.env*.local
+# Environment & Secrets
+.env*
+!.env.example
+google-services.json
+GoogleService-Info.plist
 
-# typescript
+# TypeScript
 *.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+temp/
+
+# Metro Bundler
+.metro-health-check*
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# React Native Config overrides
+app/config/env.js
+
+# Project specific
+.watchman-cookie-*
